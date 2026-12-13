@@ -1,0 +1,32 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Queue</title>
+</head>
+
+<body>
+  <h1>Study Queue</h1>
+
+  <form id="task-form">
+    <label for="task-title">Task</label>
+    <input id="task-title" type="text" required>
+    <button type="submit">Add task</button>
+  </form>
+
+  <label for="task-filter">Show</label>
+  <select id="task-filter">
+    <option value="all">All</option>
+    <option value="active">To do</option>
+    <option value="done">Done</option>
+  </select>
+
+  <p id="empty-state" hidden>No Current Tasks</p>
+  <ul id="task-list"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
